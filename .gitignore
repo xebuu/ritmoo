@@ -1,0 +1,46 @@
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+*.pyd
+
+# =====================
+# Virtual environments
+# =====================
+.venv/
+venv/
+
+# =====================
+# SQLite / local data
+# =====================
+*.db
+*.sqlite
+*.sqlite3
+
+# =====================
+# Build / packaging
+# =====================
+build/
+dist/
+*.spec
+
+# =====================
+# OS / Editor
+# =====================
+.DS_Store
+desktop.ini
+.vscode/
+.idea/
+
+# =====================
+# Logs / temp files
+# =====================
+*.log
+*.tmp
+
+# =====================
+# Optional local notes
+# =====================
+TODO.md
+ideas.txt
