@@ -1,0 +1,8 @@
+PROFILE_TABLE = """
+
+CREATE TABLE IF NOT EXISTS users (
+    id TEXT PRIMARY KEY,
+    display_name TEXT NOT NULL,
+    is_active INTEGER NOT NULL DEFAULT 1
+);
+"""
